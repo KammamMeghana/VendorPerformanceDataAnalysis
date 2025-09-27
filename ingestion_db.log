@@ -1,0 +1,7 @@
+2025-09-27 14:47:21,992-INFO-Ingestion complete
+2025-09-27 14:47:21,993-INFO-Total time taken: {total_time} minutes
+2025-09-27 14:48:36,398-INFO-Ingesting begin_inventory.csv in db
+2025-09-27 14:48:38,924-INFO-Ingesting end_inventory.csv in db
+2025-09-27 14:48:49,443-INFO-Ingesting purchases.csv in db
+2025-09-27 14:49:46,647-INFO-Ingesting purchase_prices.csv in db
+2025-09-27 14:50:25,054-INFO-Ingesting sales.csv in db
